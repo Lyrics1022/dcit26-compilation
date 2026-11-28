@@ -10,5 +10,5 @@ A compilation of React Native examples for the course DCIT 26 - Application Deve
 * https://snack.expo.dev/@lyrics1022/bautista_lab6
 * https://snack.expo.dev/@lyrics1022/bautista_lab7
 
-## Members (BSCS 3-X)
+## Members (BSCS 3-5)
 * Bautista, Lyrics E.
